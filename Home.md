@@ -5,9 +5,9 @@ Welcome to the comprehensive documentation for **Booklet Scanner** - a powerful 
 ## 📚 Navigation
 
 ### 🚀 Getting Started
-- **[Installation-Guide](Installation-Guide)** - Complete installation instructions
-- **[Quick-Start](Quick-Start)** - Get up and running in 5 minutes
-- **[System-Requirements](System-Requirements)** - Hardware and software requirements
+- **[Installation Guide](Installation-Guide)** - Complete installation instructions
+- **[Quick Start](Quick-Start)** - Get up and running in 5 minutes
+- **[System Requirements](System-Requirements)** - Hardware and software requirements
 
 ### 📖 User Guide
 - **[Using the Scanner](User-Guide)** - Step-by-step scanning instructions
