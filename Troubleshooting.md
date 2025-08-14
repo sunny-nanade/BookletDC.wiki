@@ -1,6 +1,6 @@
-# 🚨 Troubleshooting Guide
+# Troubleshooting Guide
 
-## 🔍 Quick Diagnostics
+## Quick Diagnostics
 
 ### System Health Check:
 1. **Camera Access** - Can you see camera feed?
@@ -14,9 +14,9 @@
 - **Check permissions** - Run as Administrator
 - **Clear cache** - Clear browser cache and temp files
 
-## 📸 Camera Issues
+## Camera Issues
 
-### ❌ No Camera Feed Visible
+### No Camera Feed Visible
 
 #### **Cause:** Browser permissions denied
 **Solution:**
@@ -44,7 +44,7 @@ taskkill /IM skype.exe /F
 taskkill /IM teams.exe /F
 ```
 
-### ❌ Poor Image Quality
+### Poor Image Quality
 
 #### **Solution: Lighting and positioning**
 - **Improve lighting** - Use bright, even lighting
@@ -57,7 +57,7 @@ taskkill /IM teams.exe /F
 2. Adjust quality settings in application
 3. Try different camera if multiple available
 
-### ❌ Camera Freezing or Lagging
+### Camera Freezing or Lagging
 
 #### **Solution: Performance optimization**
 ```javascript
@@ -71,9 +71,9 @@ console.log(navigator.deviceMemory); // RAM GB
 - **Lower camera resolution** in settings
 - **Restart browser**
 
-## 🔍 QR Code Detection Issues
+## QR Code Detection Issues
 
-### ❌ QR Code Not Detected
+### QR Code Not Detected
 
 #### **Camera-based detection:**
 - **Better lighting** - Ensure QR code is well-lit
@@ -92,7 +92,7 @@ console.log(navigator.deviceMemory); // RAM GB
 # Should type text directly
 ```
 
-### ❌ Scanner Gun Not Working
+### Scanner Gun Not Working
 
 #### **USB Connection Issues:**
 1. **Try different USB port**
@@ -113,9 +113,9 @@ Scanner Gun Settings:
 - Format: Plain text (no formatting)
 ```
 
-## 📄 PDF Generation Issues
+## PDF Generation Issues
 
-### ❌ PDF Not Generating
+### PDF Not Generating
 
 #### **Cause:** No images captured
 **Solution:**
@@ -140,7 +140,7 @@ del /q storage\processed_images\*
 - Check folder permissions for `storage/` directory
 - Ensure antivirus isn't blocking file creation
 
-### ❌ PDF Download Failed
+### PDF Download Failed
 
 #### **Browser download issues:**
 1. **Check browser download settings**
@@ -158,9 +158,9 @@ dir storage\generated_pdfs\
 # Copy desired PDF file
 ```
 
-## 🐍 Python Installation Issues
+## Python Installation Issues
 
-### ❌ Python Not Found
+### Python Not Found
 
 #### **Error:** `'python' is not recognized as internal or external command`
 
@@ -179,7 +179,7 @@ start.bat
 3. Restart Command Prompt
 4. Verify: `python --version`
 
-### ❌ Anaconda Conflicts
+### Anaconda Conflicts
 
 #### **Error:** `batch label not found` or similar conda errors
 
@@ -205,7 +205,7 @@ pip install -r requirements.txt
 conda run python backend/main.py
 ```
 
-### ❌ Package Installation Failed
+### Package Installation Failed
 
 #### **Pip errors:**
 ```bash
@@ -231,9 +231,9 @@ pip install -r requirements.txt -i https://pypi.org/simple/
 pip install -r requirements.txt --trusted-host pypi.org --trusted-host pypi.python.org
 ```
 
-## 🌐 Network and Firewall Issues
+## Network and Firewall Issues
 
-### ❌ Server Won't Start
+### Server Won't Start
 
 #### **Port 9000 already in use:**
 ```bash
@@ -247,7 +247,7 @@ taskkill /PID 1234 /F
 uvicorn backend.main:app --port 9001
 ```
 
-### ❌ Firewall Blocking Application
+### Firewall Blocking Application
 
 #### **Windows Firewall:**
 1. **Windows Security** → **Firewall & network protection**
@@ -260,9 +260,9 @@ uvicorn backend.main:app --port 9001
 - Use application on local machine only (127.0.0.1)
 - Request ports 9000-9010 to be opened for local development
 
-## 💾 Storage and File Issues
+## Storage and File Issues
 
-### ❌ Files Not Saving
+### Files Not Saving
 
 #### **Permission errors:**
 ```bash
@@ -279,7 +279,7 @@ mkdir storage\processed_images
 mkdir storage\temp_images
 ```
 
-### ❌ Disk Space Issues
+### Disk Space Issues
 
 #### **Clean temporary files:**
 ```bash
@@ -294,7 +294,7 @@ del /q %TEMP%\*
 dir /s storage\
 ```
 
-## 🔧 Advanced Troubleshooting
+## Advanced Troubleshooting
 
 ### Debug Mode
 
@@ -356,7 +356,7 @@ pip list
 # Check Windows Event Viewer → Application logs
 ```
 
-## 📞 Getting Additional Help
+## Getting Additional Help
 
 ### Before Reporting Issues:
 
@@ -379,7 +379,7 @@ pip list
 
 ---
 
-## ✅ Prevention Tips
+## Prevention Tips
 
 ### Regular Maintenance:
 - **Weekly cleanup** of temp files
@@ -395,6 +395,12 @@ pip list
 
 ---
 
-**Most issues resolved in under 5 minutes!** ⚡
+**Most issues resolved in under 5 minutes!**
 
 *Need more help? Check our [FAQ](FAQ) or [Community Discussions](https://github.com/sunny-nanade/BookletDC/discussions)*
+
+---
+
+**Copyright © 2025 NMIMS (Narsee Monjee Institute of Management Studies)**
+
+Made with ❤️ in MPSTME

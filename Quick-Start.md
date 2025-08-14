@@ -1,16 +1,16 @@
-# 🚀 Quick Start Guide
+# Quick Start Guide
 
 Get up and running with Booklet Scanner in just 5 minutes!
 
-## ⚡ Installation (2 minutes)
+## Installation (2 minutes)
 
-1. **Download** [`install-booklet-scanner.bat`](https://github.com/sunny-nanade/BookletDC/raw/main/install-booklet-scanner.bat)
+1. **Download** [`install-booklet-scanner.bat`](https://github.com/sunny-nanade/BookletDC/raw/main/install-booklet-scanner.bat) ← *Right-click and "Save As"*
 2. **Create** empty folder and place the file there
 3. **Double-click** the installer
 4. **Wait** for automatic setup
 5. **Application starts automatically!**
 
-## 📱 First Scan (3 minutes)
+## First Scan (3 minutes)
 
 ### Step 1: Camera Setup
 - Browser opens to `http://127.0.0.1:9000`
@@ -21,12 +21,12 @@ Get up and running with Booklet Scanner in just 5 minutes!
 ### Step 2: QR Code Detection
 Choose your scanning method:
 
-#### 📷 Camera QR Detection
+#### Camera QR Detection
 - Point camera at QR code
 - Wait for automatic detection
 - Green highlight indicates successful scan
 
-#### 🔫 Scanner Gun (if available)
+#### Scanner Gun (if available)
 - Connect USB barcode scanner
 - Focus on QR code input field
 - Scan QR code with scanner gun
@@ -44,10 +44,10 @@ Choose your scanning method:
 - **Download** your PDF automatically
 - **Find files** in `storage/generated_pdfs/`
 
-## 🎯 Basic Workflow
+## Basic Workflow
 
 ```
-📋 Place Document → 🔍 Scan QR Code → 📸 Capture Pages → 📄 Generate PDF
+Place Document → Scan QR Code → Capture Pages → Generate PDF
 ```
 
 ### Typical 5-Page Document:
@@ -59,7 +59,7 @@ Choose your scanning method:
 6. **Capture page 5** → click Capture
 7. **Generate PDF** → download complete!
 
-## ⚙️ Essential Settings
+## Essential Settings
 
 ### Camera Configuration:
 - **Resolution:** Auto-detected (usually 1280x720)
@@ -77,26 +77,26 @@ Choose your scanning method:
 - **Scanner gun:** Auto-detected when connected
 - **Manual entry:** Available as fallback
 
-## 🔧 Quick Tips
+## Quick Tips
 
-### 📸 Better Image Quality:
+### Better Image Quality:
 - **Good lighting** - avoid shadows
 - **Steady hands** - use capture button, not keyboard
 - **Document flat** - place on flat surface
 - **Fill frame** - document should fill most of camera view
 
-### 🔍 QR Code Best Practices:
+### QR Code Best Practices:
 - **Clean codes** - ensure QR code is not damaged
 - **Proper size** - QR code should be clearly visible
 - **Good contrast** - dark QR on light background
 - **Scanner position** - hold scanner 4-6 inches from code
 
-### 📄 PDF Organization:
+### PDF Organization:
 - **Consistent naming** - use QR codes for automatic naming
 - **Regular cleanup** - periodically clean `storage/` folder
 - **Backup important** - copy important PDFs to safe location
 
-## 🚨 Quick Troubleshooting
+## Quick Troubleshooting
 
 ### Camera Issues:
 - **No camera feed?** → Check camera permissions in browser
@@ -113,7 +113,7 @@ Choose your scanning method:
 - **Download failed?** → Check browser download permissions
 - **File not found?** → Look in `storage/generated_pdfs/` folder
 
-## 📚 Next Steps
+## Next Steps
 
 Once you're comfortable with basic scanning:
 
@@ -122,7 +122,7 @@ Once you're comfortable with basic scanning:
 - **Read [QR Code Guide](QR-Code-Features)** - maximize QR scanner potential
 - **Check [Troubleshooting](Troubleshooting)** - solve common issues
 
-## 📞 Need Help?
+## Need Help?
 
 - **[Full User Guide](User-Guide)** - detailed instructions
 - **[FAQ](FAQ)** - frequently asked questions
@@ -131,6 +131,12 @@ Once you're comfortable with basic scanning:
 
 ---
 
-**Happy Scanning!** 📸✨
+**Happy Scanning!**
 
 *Time to first PDF: Under 5 minutes!*
+
+---
+
+**Copyright © 2025 NMIMS (Narsee Monjee Institute of Management Studies)**
+
+Made with ❤️ in MPSTME

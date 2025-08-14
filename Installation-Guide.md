@@ -1,53 +1,53 @@
-# 📥 Installation Guide
+# Installation Guide
 
-## 🚀 Quick Install (Recommended)
+## Quick Install (Recommended)
 
 ### Method 1: One-Click Installer
-1. **Download** [`install-booklet-scanner.bat`](https://github.com/sunny-nanade/BookletDC/raw/main/install-booklet-scanner.bat) from this repository
+1. **Download** [`install-booklet-scanner.bat`](https://github.com/sunny-nanade/BookletDC/raw/main/install-booklet-scanner.bat) from this repository ← *Right-click and "Save As"*
 2. **Create** an empty folder on your computer
 3. **Put** the downloaded file in that folder
 4. **Double-click** `install-booklet-scanner.bat`
 5. **Wait** for automatic download and installation
-6. **Booklet Scanner will start automatically!** 🎉
+6. **Booklet Scanner will start automatically!**
 
 ### Method 2: Full Deployment Manager
-1. **Download** both files:
+1. **Download** both files (right-click and "Save As"):
    - [`deploy-manager.bat`](https://github.com/sunny-nanade/BookletDC/raw/main/deploy-manager.bat)
    - [`deploy-config.bat`](https://github.com/sunny-nanade/BookletDC/raw/main/deploy-config.bat)
 2. **Create** an empty folder on your computer
 3. **Put** both files in that folder
 4. **Double-click** `deploy-manager.bat`
 5. **Follow** the on-screen prompts
-6. **Enjoy** your Booklet Scanner! 🎉
+6. **Enjoy** your Booklet Scanner!
 
-## 📋 What Happens During Installation
+## What Happens During Installation
 
 ### Automatic Process:
-✅ Downloads latest version from GitHub  
-✅ Extracts all project files  
-✅ Installs Python 3.9.13 automatically (if needed)  
-✅ Sets up all dependencies  
-✅ Creates desktop shortcut with NMIMS logo  
-✅ Starts the Booklet Scanner application  
+- Downloads latest version from GitHub  
+- Extracts all project files  
+- Installs Python 3.9.13 automatically (if needed)  
+- Sets up all dependencies  
+- Creates desktop shortcut with custom branding  
+- Starts the Booklet Scanner application  
 
 ### Installation Types:
 
-#### 🔹 Standard Installation
+#### Standard Installation
 - Downloads and installs Python 3.9.13
 - Suitable for most Windows systems
 - Automatic dependency management
 
-#### 🔹 Anaconda-Safe Installation
+#### Anaconda-Safe Installation
 - Detects Anaconda/Conda environments
 - Uses conda-compatible launchers
 - Prevents environment conflicts
 
-#### 🔹 Lightweight Installation
+#### Lightweight Installation
 - Uses existing Python installation
 - Minimal download requirements
 - Fast setup for developers
 
-## 🖥️ System Requirements
+## System Requirements
 
 ### Minimum Requirements:
 - **OS:** Windows 7/8/10/11 (32-bit or 64-bit)
@@ -64,11 +64,11 @@
 - **Network:** Broadband internet connection
 - **Camera:** HD webcam (720p or higher)
 
-## 🔧 Installation Steps in Detail
+## Installation Steps in Detail
 
 ### Step 1: Download Installer
 - Visit the [GitHub repository](https://github.com/sunny-nanade/BookletDC)
-- Download `install-booklet-scanner.bat`
+- Download `install-booklet-scanner.bat` (right-click → Save As)
 - Save to a dedicated folder (e.g., `C:\BookletScanner\`)
 
 ### Step 2: Run Installation
@@ -86,7 +86,7 @@
 - Camera permissions may be requested
 - QR scanner gun can be configured if available
 
-## 🛠️ Manual Installation (Developers)
+## Manual Installation (Developers)
 
 ### Git Clone Method:
 ```bash
@@ -101,7 +101,7 @@ start.bat
 3. Run `start.bat`
 4. Python will auto-install if needed
 
-## 🔄 Updating
+## Updating
 
 ### Automatic Updates:
 - Run the same installer again
@@ -114,29 +114,29 @@ start.bat
 - Replace existing files
 - Run `start.bat` to update dependencies
 
-## 🚨 Troubleshooting Installation
+## Troubleshooting Installation
 
 ### Common Issues:
 
-#### ❌ Permission Denied
+#### Permission Denied
 **Solution:** Run installer as Administrator
 ```
 Right-click → Run as Administrator
 ```
 
-#### ❌ Network Connection Failed
+#### Network Connection Failed
 **Solution:** Check internet connection and firewall
 - Ensure internet connectivity
 - Temporarily disable firewall if needed
 - Use corporate network? Contact IT department
 
-#### ❌ Python Installation Failed
+#### Python Installation Failed
 **Solution:** Manual Python installation
 1. Download Python 3.9.13 from python.org
 2. Install with "Add to PATH" checked
 3. Run installer again
 
-#### ❌ Anaconda Conflicts
+#### Anaconda Conflicts
 **Solution:** Use Anaconda-safe installer
 - The installer automatically detects Anaconda
 - Uses `start_anaconda_safe.bat` launcher
@@ -156,7 +156,7 @@ Right-click → Run as Administrator
 3. Clear temporary files
 4. Run installer again
 
-## 📞 Getting Help
+## Getting Help
 
 ### Before Reporting Issues:
 1. Check this troubleshooting guide
@@ -175,7 +175,7 @@ Right-click → Run as Administrator
 
 ---
 
-## ✅ Post-Installation Checklist
+## Post-Installation Checklist
 
 After successful installation:
 - [ ] Desktop shortcut created
@@ -185,4 +185,10 @@ After successful installation:
 - [ ] Test scan and PDF generation
 - [ ] Bookmark the application URL
 
-**Ready to start scanning!** 📸✨
+**Ready to start scanning!**
+
+---
+
+**Copyright © 2025 NMIMS (Narsee Monjee Institute of Management Studies)**
+
+Made with ❤️ in MPSTME
